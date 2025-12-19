@@ -1,0 +1,163 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #fff;
+  font-family: "Plain Light";
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+#crsr{
+  height: 2vw;
+  width: 2vw;
+  /* background-color: #fff; */
+  border-radius: 50%;
+  border:1px solid #ffffff75;
+  position: fixed;
+  z-index: 9999;
+  transform: translate(-50% -50%);
+  /* change color when goes on different color element */
+  mix-blend-mode: difference;
+
+}
+
+/* it is loader div main div is behind this div */
+#loader{
+  height: 100%;
+  width:100%;
+  position: fixed;
+  z-index: 999;
+  background-color: #0B0B0B;
+  padding:25vh 10vw;
+}
+
+.line{
+  /* background-color: red; */
+  height: fit-content;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 3vw;
+}
+.line h1{
+  font-size: 6vw;
+  font-weight: 900;
+}
+#line1-part1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+#line1-part1 h5,#line1-part1 h6{
+  font-size: 3vw;
+  font-family: 'silk serif';
+  font-weight: 100;
+}
+#line1-part1 h5{
+  text-align: right;
+  width: 5vw;
+
+}
+#main{
+  position: relative;
+  background-color: #030303;
+}
+.line h2{
+  font-size: 4.5vw;
+  text-transform: uppercase;
+  font-weight: 900;
+  opacity:0;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+@keyframes anime{
+  0%{
+    font-family: "plain light";
+    -webkit-text-stroke: 1px #fff;
+    color: #fff;
+    font-weight: 500;
+    opacity: 1;
+  }
+  47%{
+    font-family: "plain light";
+    -webkit-text-stroke: 1px #fff;
+    color: #fff;
+    font-weight: 500;
+    opacity: 0;
+  }
+  50%{
+    font-family: "silk serif";
+    -webkit-text-stroke: 1px #fff;
+    font-weight: 500;
+    color: transparent;
+    opacity: 1;
+  }
+  100%{
+    font-family: "silk serif";
+    -webkit-text-stroke: 1px #fff;
+    font-weight: 500;
+    color: transparent;
+    opacity: 0;
+  }
+}
+#page1{
+  height:100vh;
+  width: 100%;
+  background-color: #151515;
+}
+
+#page1 #nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4vw 9vw;
+}
+
+#nav-part2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:3vw;
+}
+#nav-part2 h4{
+  font-size: 1vw;
+  font-weight: 900;
+}
+.hero{
+  /* background-color: red; */
+  width: 72%;
+  margin-left:27%;
+  height: fit-content;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 9999;
+}
+.hero:nth-child(2){
+  margin-top: 12vh;
+}
+.hero h1{
+  font-size: 7.2vw;
+  text-transform: uppercase;
+  line-height: 7.2vw;
+  font-weight: 600;
+}
+.hero h2, .hero h3{
+  font-size: 7.2vw;
+  text-transform: uppercase;
+  line-height: 7.2vw;
+  font-weight: 600;
+}
+
+.hero h2:hover{
+  -webkit-text-stroke: 2px #fff;
+  color: transparent;
+  font-weight: 500;
+}
